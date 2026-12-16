@@ -31,6 +31,8 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 .area{opacity:0;animation:fadein 1.2s ease 1.8s forwards}
 .blip{opacity:0;animation:fadein .4s ease 2.7s forwards,pulse 2.4s ease-out 3s infinite}
 .zoom{overflow:hidden}.zoom img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.025)}
+#drill-in:focus{outline:none;border-color:#8b7dff;box-shadow:0 0 0 3px rgba(139,125,255,.35)}
+.go:hover{background:#9d91ff!important}
 @media(prefers-reduced-motion:reduce){.tape,.drawn,.area,.blip,.mile{animation:none;opacity:1;stroke-dashoffset:0}}
 </style>
 </head>
@@ -42,6 +44,7 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 <a href="#top" style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1.2; text-decoration: none">Francisco Marquez</a>
 <div style="display: flex; flex-wrap: wrap; gap: 0 26px; font-size: 14px">
 <a href="#research" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Research</a>
+<a href="#games" class="hide-sm" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Market Games</a>
 <a href="#projects" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Projects</a>
 <a href="#demo" class="hide-sm" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Demo</a>
 <a href="#experience" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Experience</a>
@@ -255,23 +258,42 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 </div>
 </section>
 
+<section id="games" style="background: radial-gradient(1200px 500px at 85% 0%, #24206b 0%, rgba(36,32,107,0) 60%), #0b0d2b; color: #ffffff; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; color: #a9a6e8">Featured project · Web app</p>
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.5vw, 64px); line-height: 0.95">Market <em>Games</em></h2>
+<p style="margin: 0; font-size: 17px; color: #cfcdf2; max-width: 34em">18 browser games for quant trading interviews: market making, options and expected value, ETF arbitrage, card and dice markets, Fermi estimation, Kelly bet sizing and a Zetamac-style mental math sprint. Accounts and progress run on Firebase Authentication and Cloud Firestore.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px; font-weight: 500">
+<a href="https://frankiemarquez.github.io/market-games/" data-goatcounter-click="market-games-play" style="color: #ffffff; padding: 10px 0">Play the full site ↗</a>
+<a href="https://github.com/frankiemarquez/market-games" data-goatcounter-click="code-market-games" style="color: #ffffff; padding: 10px 0">Code ↗</a>
+</div>
+<div style="margin-top: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<span style="font-size: 15px; font-weight: 600">Try it: 30-second math sprint</span>
+<span style="font-size: 13px; color: #a9a6e8">Zetamac-style</span>
+</div>
+<div style="height: 4px; border-radius: 2px; background: rgba(255,255,255,0.12); overflow: hidden"><div style="height: 100%; width: 100%; background: #8b7dff"></div></div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 15px; color: #cfcdf2; max-width: 22em">Arithmetic like a trading-firm screen. Type each answer; it advances when it's right.</p>
+<button type="button" class="go" data-on="click:0" style="min-height: 46px; padding: 0 22px; font: inherit; font-weight: 600; font-size: 15px; border: 0; border-radius: 999px; background: #8b7dff; color: #0b0d2b; cursor: pointer">Start sprint</button>
+</div>
+
+
+
+</div>
+</div>
+<div style="flex: 1.3 1 480px">
+<div class="zoom" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 40px 90px -30px rgba(0,0,0,.7)"><img src="images/market-games.jpg" alt="Market Games home page" style="display: block; width: 100%; height: auto; aspect-ratio: 1440 / 730; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+</section>
+
 <section id="projects" style="padding: clamp(72px, 9vw, 128px) max(6vw, 20px) 0">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px 80px">
 <h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Projects</h2>
 <div style="flex: 3 1 600px; display: flex; flex-direction: column; border-top: 1px solid #111111">
-
-<article style="padding: 30px 0 32px; border-bottom: 1px solid #ececec; display: flex; flex-direction: column; gap: 10px">
-<div class="zoom" style="border: 1px solid #ececec; margin-bottom: 14px"><img src="images/market-games.jpg" alt="Market Games home page" style="display: block; width: 100%; height: auto; aspect-ratio: 1440 / 730; object-fit: cover; object-position: top"></div>
-<p style="margin: 0; font-size: 13px; color: #6b6b70">Web app · Trading-interview practice</p>
-<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1">Market Games</h3>
-<p style="margin: 0; color: #3a3a3e; max-width: 40em">A site of 18 browser games for quant trading interview prep: a market-making interviewer, options and expected-value drills, ETF arbitrage, card and dice markets, Fermi estimation, Higher or Lower with Kelly bet sizing, and a Zetamac-style mental math sprint. Includes a daily challenge, an interview mode, and accounts and progress tracking built on Firebase Authentication and Cloud Firestore.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px">
-<p style="margin: 0; font-size: 14px; color: #6b6b70">JavaScript · Firebase · GitHub Pages</p>
-<div style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; font-weight: 500">
-<a href="https://frankiemarquez.github.io/market-games/" data-goatcounter-click="market-games-play" style="padding: 10px 0">Play it ↗</a><a href="https://github.com/frankiemarquez/market-games" data-goatcounter-click="code-market-games" style="padding: 10px 0">Code ↗</a>
-</div>
-</div>
-</article>
 
 <article style="padding: 30px 0 32px; border-bottom: 1px solid #ececec; display: flex; flex-direction: column; gap: 10px">
 
@@ -316,16 +338,16 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 
 
-<button type="button" data-on="click:0" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
+<button type="button" data-on="click:1" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
 
 
-<button type="button" data-on="click:1" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.5</button>
+<button type="button" data-on="click:2" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.5</button>
 
-<button type="button" data-on="click:2" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">2.0</button>
+<button type="button" data-on="click:3" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">2.0</button>
 
 
 
-<button type="button" data-on="click:3" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">2.5</button>
+<button type="button" data-on="click:4" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">2.5</button>
 
 </div>
 </div>
@@ -334,13 +356,13 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 
 
-<button type="button" data-on="click:4" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">20</button>
+<button type="button" data-on="click:5" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">20</button>
 
-<button type="button" data-on="click:5" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">30</button>
+<button type="button" data-on="click:6" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">30</button>
 
 
 
-<button type="button" data-on="click:6" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">60</button>
+<button type="button" data-on="click:7" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">60</button>
 
 </div>
 </div>
@@ -349,17 +371,17 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
 
 
-<button type="button" data-on="click:7" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">None</button>
+<button type="button" data-on="click:8" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">None</button>
 
-<button type="button" data-on="click:8" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">0.5</button>
+<button type="button" data-on="click:9" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">0.5</button>
 
 
 
-<button type="button" data-on="click:9" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
+<button type="button" data-on="click:10" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
 
 </div>
 </div>
-<button type="button" data-on="click:10" style="align-self: flex-start; min-height: 44px; padding: 0 2px; font: inherit; font-size: 15px; font-weight: 500; border: 0; border-bottom: 1px solid #111111; background: transparent; color: #111111; cursor: pointer">New price sample, #9</button>
+<button type="button" data-on="click:11" style="align-self: flex-start; min-height: 44px; padding: 0 2px; font: inherit; font-size: 15px; font-weight: 500; border: 0; border-bottom: 1px solid #111111; background: transparent; color: #111111; cursor: pointer">New price sample, #9</button>
 <dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-top: 22px; border-top: 1px solid #ececec">
 <div><dt style="font-size: 13px; color: #6b6b70">Round trips</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">6</dd></div>
 <div><dt style="font-size: 13px; color: #6b6b70">Win rate</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">83%</dd></div>
@@ -543,7 +565,7 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 </section>
 
 </div>
-<script type="text/template" id="demo-tpl"><section id="demo" style="background: #f5f5f2; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
+<script type="text/template" id="tpl-demo"><section id="demo" style="background: #f5f5f2; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; gap: 20px 80px">
 <h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Pairs trading, <em>live</em></h2>
@@ -613,6 +635,48 @@ a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{
 </div>
 </div>
 </section></script>
+<script type="text/template" id="tpl-games"><section id="games" style="background: radial-gradient(1200px 500px at 85% 0%, #24206b 0%, rgba(36,32,107,0) 60%), #0b0d2b; color: #ffffff; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 14px; color: #a9a6e8">Featured project · Web app</p>
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.5vw, 64px); line-height: 0.95">Market <em>Games</em></h2>
+<p style="margin: 0; font-size: 17px; color: #cfcdf2; max-width: 34em">18 browser games for quant trading interviews: market making, options and expected value, ETF arbitrage, card and dice markets, Fermi estimation, Kelly bet sizing and a Zetamac-style mental math sprint. Accounts and progress run on Firebase Authentication and Cloud Firestore.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px; font-weight: 500">
+<a href="https://frankiemarquez.github.io/market-games/" style="color: #ffffff; padding: 10px 0">Play the full site ↗</a>
+<a href="https://github.com/frankiemarquez/market-games" style="color: #ffffff; padding: 10px 0">Code ↗</a>
+</div>
+<div style="margin-top: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<span style="font-size: 15px; font-weight: 600">Try it: 30-second math sprint</span>
+<span style="font-size: 13px; color: #a9a6e8">{{dStatus}}</span>
+</div>
+<div style="height: 4px; border-radius: 2px; background: rgba(255,255,255,0.12); overflow: hidden"><div style="height: 100%; width: {{dBar}}; background: #8b7dff"></div></div>
+<sc-if value="{{dIdle}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 15px; color: #cfcdf2; max-width: 22em">Arithmetic like a trading-firm screen. Type each answer; it advances when it's right.</p>
+<button type="button" class="go" onClick="{{startDrill}}" style="min-height: 46px; padding: 0 22px; font: inherit; font-weight: 600; font-size: 15px; border: 0; border-radius: 999px; background: #8b7dff; color: #0b0d2b; cursor: pointer">Start sprint</button>
+</div>
+</sc-if>
+<sc-if value="{{dRun}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 46px; line-height: 1; white-space: nowrap">{{dQText}} =</p>
+<input id="drill-in" type="text" inputmode="numeric" autocomplete="off" aria-label="Your answer" value="{{dIn}}" onChange="{{onAns}}" style="width: 130px; height: 52px; padding: 0 14px; font: inherit; font-size: 24px; color: #ffffff; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.3); border-radius: 10px">
+<p style="margin: 0 0 0 auto; font-size: 15px; color: #cfcdf2">Score <span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 30px; color: #ffffff">{{dScore}}</span></p>
+</div>
+</sc-if>
+<sc-if value="{{dDone}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<p style="margin: 0; font-size: 15px; color: #cfcdf2"><span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; color: #ffffff; margin-right: 8px">{{dScore}}</span>correct in 30 seconds. {{dVerdict}}</p>
+<button type="button" class="go" onClick="{{startDrill}}" style="min-height: 46px; padding: 0 22px; font: inherit; font-weight: 600; font-size: 15px; border: 0; border-radius: 999px; background: #8b7dff; color: #0b0d2b; cursor: pointer">Again</button>
+</div>
+</sc-if>
+</div>
+</div>
+<div style="flex: 1.3 1 480px">
+<div class="zoom" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 40px 90px -30px rgba(0,0,0,.7)"><img src="images/market-games.jpg" alt="Market Games home page" style="display: block; width: 100%; height: auto; aspect-ratio: 1440 / 730; object-fit: cover; object-position: top"></div>
+</div>
+</div>
+</section></script>
 <script>
 function getPath(scope, path) {
   path = path.trim();
@@ -627,7 +691,8 @@ function holes(text, scope, handlers) {
   text = text.replace(/\s+hint-[\w-]+="[^"]*"/g, '');
   text = text.replace(/\son([A-Z]\w*)="\{\{([^}]+)\}\}"/g, (m, ev, p) => {
     handlers.push(getPath(scope, p));
-    return ' data-on="' + ev.toLowerCase() + ':' + (handlers.length - 1) + '"';
+    const name = ev.toLowerCase() === 'change' ? 'input' : ev.toLowerCase();
+    return ' data-on="' + name + ':' + (handlers.length - 1) + '"';
   });
   return text.replace(/\{\{([^}]+)\}\}/g, (m, p) => esc(getPath(scope, p)));
 }
@@ -662,7 +727,7 @@ class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; } setSta
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { entry: 2, look: 30, seed: 9, cost: 0.5 };
+    this.state = { entry: 2, look: 30, seed: 9, cost: 0.5, dState: 'idle', dQ: null, dIn: '', dScore: 0, dEnd: 0, dNow: 0, dBest: 0 };
   }
   demo() {
     const { entry, look, seed, cost } = this.state;
@@ -742,6 +807,32 @@ class Component extends DCLogic {
     });
     return { miles, heroLine: line, heroArea: line + ' L985 160 L0 160 Z', heroEndTop: (Y(ys[n - 1]) / 160 * 100).toFixed(1) + '%' };
   }
+  componentWillUnmount() { clearInterval(this.tm); }
+  newQ() {
+    const r = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+    const k = r(0, 3);
+    if (k === 0) { const a = r(2, 100), b = r(2, 100); return { text: a + ' + ' + b, ans: a + b }; }
+    if (k === 1) { const a = r(2, 100), b = r(2, 100); return { text: (a + b) + ' − ' + a, ans: b }; }
+    if (k === 2) { const a = r(2, 12), b = r(2, 100); return { text: a + ' × ' + b, ans: a * b }; }
+    const a = r(2, 12), b = r(2, 100); return { text: (a * b) + ' ÷ ' + a, ans: b };
+  }
+  startDrill() {
+    clearInterval(this.tm);
+    const now = Date.now();
+    this.setState({ dState: 'run', dQ: this.newQ(), dIn: '', dScore: 0, dEnd: now + 30000, dNow: now });
+    this.tm = setInterval(() => {
+      const t = Date.now();
+      if (t >= this.state.dEnd) { clearInterval(this.tm); this.setState({ dState: 'done', dNow: t, dBest: Math.max(this.state.dBest, this.state.dScore) }); }
+      else this.setState({ dNow: t });
+    }, 100);
+    setTimeout(() => { const el = document.getElementById('drill-in'); if (el) el.focus(); }, 60);
+  }
+  onAns(e) {
+    if (this.state.dState !== 'run') return;
+    const v = String(e.target.value).replace(/[^0-9-]/g, '');
+    if (v !== '' && Number(v) === this.state.dQ.ans) this.setState({ dScore: this.state.dScore + 1, dQ: this.newQ(), dIn: '' });
+    else this.setState({ dIn: v });
+  }
   renderVals() {
     const tape = [
       { v: '6 / 6', k: 'unseen objects identified · Stanford SURF' },
@@ -757,6 +848,14 @@ class Component extends DCLogic {
     return {
       ...this.demo(),
       ...this.hero(),
+      dIdle: this.state.dState === 'idle', dRun: this.state.dState === 'run', dDone: this.state.dState === 'done',
+      dQText: this.state.dQ ? this.state.dQ.text : '',
+      dIn: this.state.dIn, dScore: String(this.state.dScore),
+      dBar: this.state.dState === 'run' ? Math.max(0, (this.state.dEnd - this.state.dNow) / 300).toFixed(1) + '%' : (this.state.dState === 'done' ? '0%' : '100%'),
+      dStatus: this.state.dState === 'run' ? Math.max(0, Math.ceil((this.state.dEnd - this.state.dNow) / 1000)) + 's left' : (this.state.dBest ? 'Best: ' + this.state.dBest : 'Zetamac-style'),
+      dVerdict: this.state.dScore >= 15 ? 'Trading-desk fast.' : (this.state.dScore >= 8 ? 'Solid. Interviewers like 30+ in two minutes.' : 'Warm-up done. The full site has longer drills.'),
+      startDrill: () => this.startDrill(),
+      onAns: (e) => this.onAns(e),
       tapeTwice: tape.concat(tape),
       entryOpts: opts([1, 1.5, 2, 2.5], 'entry', (v) => v.toFixed(1)),
       lookOpts: opts([20, 30, 60], 'look', (v) => String(v)),
@@ -766,8 +865,7 @@ class Component extends DCLogic {
       reseed: () => this.setState({ seed: this.state.seed + 1 }),
       accent: this.props.accent ?? '#2f4fd8',
       projects: [
-        { kind: 'Web app · Trading-interview practice', title: 'Market Games', body: 'A site of 18 browser games for quant trading interview prep: a market-making interviewer, options and expected-value drills, ETF arbitrage, card and dice markets, Fermi estimation, Higher or Lower with Kelly bet sizing, and a Zetamac-style mental math sprint. Includes a daily challenge, an interview mode, and accounts and progress tracking built on Firebase Authentication and Cloud Firestore.', img: 'images/market-games.jpg', alt: 'Market Games home page', tags: 'JavaScript · Firebase · GitHub Pages', links: [ { label: 'Play it ↗', href: 'https://frankiemarquez.github.io/market-games/' }, { label: 'Code ↗', href: 'https://github.com/frankiemarquez/market-games' } ] },
-        { kind: 'Quantitative finance', title: 'Statistical Arbitrage & Pairs Trading', body: 'A pipeline analyzing 15+ equity pairs with Engle–Granger cointegration tests and rolling z-score signals, backtesting mean-reversion strategies on separate training, validation and test periods to minimize look-ahead bias.', img: '', tags: 'Python · Pandas · NumPy', links: [ { label: 'Try the demo', href: '#demo' }, { label: 'Code ↗', href: 'https://github.com/frankiemarquez/pairs-trading-backtester' } ] },
+                { kind: 'Quantitative finance', title: 'Statistical Arbitrage & Pairs Trading', body: 'A pipeline analyzing 15+ equity pairs with Engle–Granger cointegration tests and rolling z-score signals, backtesting mean-reversion strategies on separate training, validation and test periods to minimize look-ahead bias.', img: '', tags: 'Python · Pandas · NumPy', links: [ { label: 'Try the demo', href: '#demo' }, { label: 'Code ↗', href: 'https://github.com/frankiemarquez/pairs-trading-backtester' } ] },
         { kind: 'Machine learning research · Algoverse', title: 'Evaluating ML Model Behavior', body: 'Experiments comparing data processing techniques and model performance across configurations, with findings used to guide model improvements.', img: '', tags: 'Python · Machine learning', links: [] }
       ],
       timeline: [
@@ -795,17 +893,27 @@ class Component extends DCLogic {
 }
 
 const comp = new Component({});
-const tpl = document.getElementById('demo-tpl').textContent;
+const tpls = { demo: document.getElementById('tpl-demo').textContent, games: document.getElementById('tpl-games').textContent };
+const last = {};
 function draw() {
-  const handlers = [];
-  const html = render(tpl, comp.renderVals(), handlers);
-  const box = document.createElement('div'); box.innerHTML = html;
-  const fresh = box.firstElementChild;
-  document.getElementById('demo').replaceWith(fresh);
-  fresh.querySelectorAll('[data-on]').forEach((el) => {
-    const [ev, n] = el.getAttribute('data-on').split(':');
-    el.addEventListener(ev, handlers[+n]);
-  });
+  const vals = comp.renderVals();
+  for (const id in tpls) {
+    const handlers = [];
+    const html = render(tpls[id], vals, handlers);
+    const live = document.getElementById(id);
+    if (!live) continue;
+    const act = document.activeElement, actId = act && live.contains(act) ? act.id : '';
+    const box = document.createElement('div'); box.innerHTML = html;
+    const fresh = box.firstElementChild;
+    if (last[id] === html) {
+      live.querySelectorAll('[data-on]').forEach((el, k) => { el.__h && el.removeEventListener(el.__ev, el.__h); const [ev, n] = el.getAttribute('data-on').split(':'); el.__ev = ev; el.__h = handlers[+n]; el.addEventListener(ev, el.__h); });
+      continue;
+    }
+    last[id] = html;
+    live.replaceWith(fresh);
+    fresh.querySelectorAll('[data-on]').forEach((el) => { const [ev, n] = el.getAttribute('data-on').split(':'); el.__ev = ev; el.__h = handlers[+n]; el.addEventListener(ev, el.__h); });
+    if (actId) { const el = document.getElementById(actId); if (el) { el.focus(); if (el.setSelectionRange) { const n = el.value.length; el.setSelectionRange(n, n); } } }
+  }
 }
 draw();
 </script>
