@@ -1,6 +1,6 @@
 # Francisco Marquez
 
-Personal website: https://frankiemarquez.github.io/personal-website/
+Personal website: https://frankiemarquez.com
 
 Applied Mathematics at UC Berkeley. Research at Stanford IPRL (SURF 2026), Market Games, and statistical arbitrage.
 
