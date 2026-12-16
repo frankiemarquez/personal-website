@@ -1,207 +1,812 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Hyperspace by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisco Marquez · Applied Mathematics, UC Berkeley</title>
+<meta name="description" content="Francisco Marquez: Applied Mathematics at UC Berkeley. Quantitative finance, machine learning and robotics research. Stanford SURF, Market Games, statistical arbitrage.">
+<meta property="og:title" content="Francisco Marquez">
+<meta property="og:description" content="Applied Mathematics at UC Berkeley. Statistical arbitrage, trading-interview games, and robot perception research at Stanford.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://frankiemarquez.github.io/personal-website/">
+<meta property="og:image" content="https://frankiemarquez.github.io/personal-website/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#111111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#2f4fd8}
+*{box-sizing:border-box;min-width:0}
+@media(min-width:900px){.stick{position:sticky;top:28px;align-self:flex-start}}
+@media(max-width:600px){.hide-sm{display:none}}
+@media(max-width:899px){.hide-md{display:none!important}}
+.mile{opacity:0;animation:fadein .6s ease forwards}
+@keyframes tape{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(47,79,216,.45)}70%{box-shadow:0 0 0 12px rgba(47,79,216,0)}100%{box-shadow:0 0 0 0 rgba(47,79,216,0)}}
+.tape{animation:tape 48s linear infinite}
+.tape:hover{animation-play-state:paused}
+.drawn{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s cubic-bezier(.4,0,.2,1) .2s forwards}
+.area{opacity:0;animation:fadein 1.2s ease 1.8s forwards}
+.blip{opacity:0;animation:fadein .4s ease 2.7s forwards,pulse 2.4s ease-out 3s infinite}
+.zoom{overflow:hidden}.zoom img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.025)}
+@media(prefers-reduced-motion:reduce){.tape,.drawn,.area,.blip,.mile{animation:none;opacity:1;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #111111; background: #ffffff; font-size: 16px; line-height: 1.65; overflow-x: clip">
 
-		<!-- Sidebar -->
-			<section id="sidebar">
-				<div class="inner">
-					<nav>
-						<ul>
-							<li><a href="#intro">Welcome</a></li>
-							<li><a href="#one">Who I am</a></li>
-							<li><a href="#two">Experience</a></li>
-							<li><a href="#three">Get in touch</a></li>
-						</ul>
-					</nav>
-				</div>
-			</section>
+<header style="padding: 22px max(6vw, 20px); border-bottom: 1px solid #ececec">
+<nav style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 28px">
+<a href="#top" style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1.2; text-decoration: none">Francisco Marquez</a>
+<div style="display: flex; flex-wrap: wrap; gap: 0 26px; font-size: 14px">
+<a href="#research" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Research</a>
+<a href="#projects" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Projects</a>
+<a href="#demo" class="hide-sm" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Demo</a>
+<a href="#experience" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Experience</a>
+<a href="#education" class="hide-sm" style="color: #6b6b70; text-decoration: none; padding: 10px 0">Education</a>
+<a href="Francisco_Marquez_Resume.pdf" style="color: #111111; padding: 10px 0">Resume</a>
+</div>
+</nav>
+</header>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<section id="top" style="padding: clamp(56px, 9vw, 128px) 0 0">
+<div style="max-width: calc(1120px + 2 * max(6vw, 20px)); margin: 0 auto; padding: 0 max(6vw, 20px); display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: flex-end">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 26px">
+<h1 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(60px, 9vw, 116px); line-height: 0.92; letter-spacing: -0.02em">Francisco<br><em>Marquez</em></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #3a3a3e; max-width: 31em">Applied Mathematics at UC Berkeley. I build mathematical systems for markets and machines: statistical arbitrage models, trading-interview games, and robot perception research at Stanford.</p>
+<p style="margin: 0; font-size: 15px; color: #111111; display: flex; align-items: baseline; gap: 10px"><span style="flex: none; width: 7px; height: 7px; border-radius: 50%; background: #2f4fd8; transform: translateY(-1px)"></span>Seeking Summer 2027 internships in quantitative research, machine learning and robotics.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px; font-weight: 500">
+<a href="Francisco_Marquez_Resume.pdf" style="padding: 10px 0">Resume</a>
+<a href="https://github.com/frankiemarquez" style="padding: 10px 0">GitHub</a>
+<a href="https://www.linkedin.com/in/frankiemarquez/" style="padding: 10px 0">LinkedIn</a>
+<a href="mailto:frnkiemarquez@gmail.com" style="padding: 10px 0">Email</a>
+</div>
+</div>
+<div style="flex: 0 1 340px; margin: 0 auto">
+<img src="images/headshot.jpg" alt="Portrait of Francisco Marquez" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%">
+</div>
+</div>
+<div style="position: relative; height: clamp(170px, 19vw, 260px); margin-top: clamp(24px, 4vw, 48px)">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 66%">
+<svg viewBox="0 0 1000 160" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+<path class="area" d="M0.0 143.7 L5.5 146.0 L11.0 146.7 L16.5 150.0 L22.0 150.0 L27.5 148.2 L33.0 144.4 L38.5 143.3 L44.0 145.5 L49.5 142.7 L55.0 144.1 L60.5 142.1 L66.0 139.1 L71.5 136.1 L77.0 135.3 L82.5 135.5 L88.0 134.4 L93.5 133.5 L99.1 135.7 L104.6 133.2 L110.1 134.8 L115.6 136.7 L121.1 138.5 L126.6 141.9 L132.1 141.0 L137.6 142.9 L143.1 144.6 L148.6 145.2 L154.1 144.5 L159.6 140.7 L165.1 142.4 L170.6 139.7 L176.1 143.1 L181.6 142.0 L187.1 139.2 L192.6 138.5 L198.1 136.3 L203.6 132.7 L209.1 132.0 L214.6 130.9 L220.1 130.8 L225.6 129.7 L231.1 130.8 L236.6 134.0 L242.1 132.9 L247.6 135.2 L253.1 134.5 L258.6 133.8 L264.1 131.9 L269.6 132.1 L275.1 128.6 L280.6 131.6 L286.1 131.8 L291.6 134.9 L297.2 136.3 L302.7 133.5 L308.2 134.6 L313.7 136.4 L319.2 139.7 L324.7 137.8 L330.2 134.0 L335.7 131.3 L341.2 131.5 L346.7 132.2 L352.2 128.4 L357.7 125.8 L363.2 125.2 L368.7 125.0 L374.2 125.9 L379.7 124.1 L385.2 126.8 L390.7 123.8 L396.2 124.5 L401.7 121.8 L407.2 119.6 L412.7 117.3 L418.2 118.7 L423.7 120.2 L429.2 118.8 L434.7 119.5 L440.2 118.2 L445.7 117.4 L451.2 114.5 L456.7 114.3 L462.2 117.1 L467.7 118.5 L473.2 116.8 L478.7 120.1 L484.2 116.5 L489.7 113.5 L495.3 116.2 L500.8 113.3 L506.3 111.6 L511.8 109.1 L517.3 111.0 L522.8 110.2 L528.3 111.7 L533.8 112.9 L539.3 111.8 L544.8 109.5 L550.3 110.8 L555.8 110.8 L561.3 114.0 L566.8 113.1 L572.3 115.0 L577.8 112.0 L583.3 112.9 L588.8 115.2 L594.3 118.1 L599.8 115.2 L605.3 112.4 L610.8 110.2 L616.3 110.1 L621.8 107.5 L627.3 106.6 L632.8 103.2 L638.3 100.8 L643.8 98.7 L649.3 95.6 L654.8 95.2 L660.3 94.3 L665.8 89.7 L671.3 87.9 L676.8 89.8 L682.3 90.3 L687.8 85.6 L693.4 80.9 L698.9 76.6 L704.4 74.9 L709.9 75.9 L715.4 72.8 L720.9 68.4 L726.4 65.8 L731.9 62.6 L737.4 58.4 L742.9 56.0 L748.4 54.7 L753.9 52.5 L759.4 53.1 L764.9 51.4 L770.4 51.9 L775.9 48.9 L781.4 48.4 L786.9 48.1 L792.4 50.3 L797.9 52.2 L803.4 50.2 L808.9 48.9 L814.4 45.2 L819.9 45.0 L825.4 44.5 L830.9 44.2 L836.4 46.4 L841.9 47.5 L847.4 45.1 L852.9 44.4 L858.4 46.4 L863.9 43.0 L869.4 42.4 L874.9 44.5 L880.4 42.0 L885.9 42.5 L891.5 42.5 L897.0 42.4 L902.5 40.4 L908.0 36.7 L913.5 32.3 L919.0 31.8 L924.5 30.7 L930.0 27.1 L935.5 23.7 L941.0 23.8 L946.5 22.1 L952.0 21.4 L957.5 23.5 L963.0 19.4 L968.5 20.6 L974.0 17.9 L979.5 19.0 L985.0 15.0 L985 160 L0 160 Z" fill="#2f4fd8" fill-opacity="0.07"></path>
+<path class="drawn" d="M0.0 143.7 L5.5 146.0 L11.0 146.7 L16.5 150.0 L22.0 150.0 L27.5 148.2 L33.0 144.4 L38.5 143.3 L44.0 145.5 L49.5 142.7 L55.0 144.1 L60.5 142.1 L66.0 139.1 L71.5 136.1 L77.0 135.3 L82.5 135.5 L88.0 134.4 L93.5 133.5 L99.1 135.7 L104.6 133.2 L110.1 134.8 L115.6 136.7 L121.1 138.5 L126.6 141.9 L132.1 141.0 L137.6 142.9 L143.1 144.6 L148.6 145.2 L154.1 144.5 L159.6 140.7 L165.1 142.4 L170.6 139.7 L176.1 143.1 L181.6 142.0 L187.1 139.2 L192.6 138.5 L198.1 136.3 L203.6 132.7 L209.1 132.0 L214.6 130.9 L220.1 130.8 L225.6 129.7 L231.1 130.8 L236.6 134.0 L242.1 132.9 L247.6 135.2 L253.1 134.5 L258.6 133.8 L264.1 131.9 L269.6 132.1 L275.1 128.6 L280.6 131.6 L286.1 131.8 L291.6 134.9 L297.2 136.3 L302.7 133.5 L308.2 134.6 L313.7 136.4 L319.2 139.7 L324.7 137.8 L330.2 134.0 L335.7 131.3 L341.2 131.5 L346.7 132.2 L352.2 128.4 L357.7 125.8 L363.2 125.2 L368.7 125.0 L374.2 125.9 L379.7 124.1 L385.2 126.8 L390.7 123.8 L396.2 124.5 L401.7 121.8 L407.2 119.6 L412.7 117.3 L418.2 118.7 L423.7 120.2 L429.2 118.8 L434.7 119.5 L440.2 118.2 L445.7 117.4 L451.2 114.5 L456.7 114.3 L462.2 117.1 L467.7 118.5 L473.2 116.8 L478.7 120.1 L484.2 116.5 L489.7 113.5 L495.3 116.2 L500.8 113.3 L506.3 111.6 L511.8 109.1 L517.3 111.0 L522.8 110.2 L528.3 111.7 L533.8 112.9 L539.3 111.8 L544.8 109.5 L550.3 110.8 L555.8 110.8 L561.3 114.0 L566.8 113.1 L572.3 115.0 L577.8 112.0 L583.3 112.9 L588.8 115.2 L594.3 118.1 L599.8 115.2 L605.3 112.4 L610.8 110.2 L616.3 110.1 L621.8 107.5 L627.3 106.6 L632.8 103.2 L638.3 100.8 L643.8 98.7 L649.3 95.6 L654.8 95.2 L660.3 94.3 L665.8 89.7 L671.3 87.9 L676.8 89.8 L682.3 90.3 L687.8 85.6 L693.4 80.9 L698.9 76.6 L704.4 74.9 L709.9 75.9 L715.4 72.8 L720.9 68.4 L726.4 65.8 L731.9 62.6 L737.4 58.4 L742.9 56.0 L748.4 54.7 L753.9 52.5 L759.4 53.1 L764.9 51.4 L770.4 51.9 L775.9 48.9 L781.4 48.4 L786.9 48.1 L792.4 50.3 L797.9 52.2 L803.4 50.2 L808.9 48.9 L814.4 45.2 L819.9 45.0 L825.4 44.5 L830.9 44.2 L836.4 46.4 L841.9 47.5 L847.4 45.1 L852.9 44.4 L858.4 46.4 L863.9 43.0 L869.4 42.4 L874.9 44.5 L880.4 42.0 L885.9 42.5 L891.5 42.5 L897.0 42.4 L902.5 40.4 L908.0 36.7 L913.5 32.3 L919.0 31.8 L924.5 30.7 L930.0 27.1 L935.5 23.7 L941.0 23.8 L946.5 22.1 L952.0 21.4 L957.5 23.5 L963.0 19.4 L968.5 20.6 L974.0 17.9 L979.5 19.0 L985.0 15.0" pathLength="1" fill="none" stroke="#2f4fd8" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"></path>
+</svg>
 
-				<!-- Intro -->
-					<section id="intro" class="wrapper style1 fullscreen fade-up">
-						<div class="inner">
-							<h1>Francisco Marquez</h1>
-							<p>A freshman majoring in Computer Science and Mathematics, committed to exploring innovative solutions in technology and data analysis. <a </p>
-							<ul class="actions">
-								<li><a href="#one" class="button scrolly">Learn more</a></li>
-							</ul>
-						</div>
-					</section>
+<div class="mile" style="position: absolute; left: 12.66%; top: 88.7%; width: 0; height: 0; animation-delay: 0.71s">
+<span class="hide-md" style="position: absolute; left: 0; bottom: 6px; width: 1px; height: 26px; background: #cfcfd6"></span>
+<div class="hide-md" style="position: absolute; left: 0; bottom: 36px; transform: translateX(-8px); white-space: nowrap; display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-size: 12px; color: #6b6b70">Sep 2024</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 18px; color: #111111">MESA peer leader</span>
+</div>
+<span style="position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #ffffff; border: 1.5px solid #2f4fd8; box-sizing: border-box"></span>
+</div>
 
-				<!-- One -->
-					<section id="one" class="wrapper style2 spotlights">
-						<section>
-							<a href="#" class="image"><img src="images/IMG_6831.JPEG" alt="" data-position="center center" /></a>
-							<div class="content">
-								<div class="inner">
-									<h2>Who I am</h2>
-									<p>I am currently a freshman at Foothill College majoring in Computer Science and Mathematics. Along with acheiving various certifications from my institution</p>
-									<ul class="actions">
-									
-									</ul>
-								</div>
-							</div>
-						</section>
-						<section>
-							<a href="#" class="image"><img src="images/awards.jpeg" alt="" data-position="top center" /></a>
-							<div class="content">
-								<div class="inner">
-									<h2>Education & Certifications</h2>
-									<p>My educational journey has been complemented by various certifications, reflecting my commitment to continuous learning and professional development in the field of technology.</p>
-									<ul class="actions">
-									</ul>
-								</div>
-							</div>
-						</section>
-						<section>
-							<a href="#" class="image"><img src="images/innovationai-high-resolution-logo.png" alt="" data-position="25% 25%" /></a>
-							<div class="content">
-								<div class="inner">
-									<h2>Projects & Interests</h2>
-									<p>Beyond my academic pursuits, I am deeply interested in exploring cutting-edge developments in artificial intelligence, machine learning, and cybersecurity. I also enjoy contributing to open-source projects and participating in hackathons, where I can collaborate with like-minded individuals and challenge myself to think creatively.
-									</p>
-									<ul class="actions">
-								
-									</ul>
-								</div>
-							</div>
-						</section>
-					</section>
+<div class="mile" style="position: absolute; left: 41.27%; top: 73.3%; width: 0; height: 0; animation-delay: 1.41s">
+<span class="hide-md" style="position: absolute; left: 0; bottom: 6px; width: 1px; height: 58px; background: #cfcfd6"></span>
+<div class="hide-md" style="position: absolute; left: 0; bottom: 68px; transform: translateX(-50%); white-space: nowrap; display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-size: 12px; color: #6b6b70">Jun 2025</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 18px; color: #111111">Algoverse AI research</span>
+</div>
+<span style="position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #ffffff; border: 1.5px solid #2f4fd8; box-sizing: border-box"></span>
+</div>
 
-				<!-- Two -->
-					<section id="two" class="wrapper style3 fade-up">
-						<div class="inner">
-							<h2>Experience</h2>
-							<div class="features">
-								<section>
-									<span class="icon solid major fa-code"></span>
-									<h3>Non Profit Organization Founder</h3>
-									<p>Founded a Non Profit Organization which focused on teaching youth the basics of coding and AI models</p>
-								</section>
-								<section>
-									<span class="icon solid major fa-lock"></span>
-									<h3>Cybersecurity Certification</h3>
-									<p>Acquired comprehensive knowledge in threat analysis, risk management, and security protocols.
-										Demonstrated proficiency in identifying vulnerabilities, implementing security measures, and responding to cyber incidents.
-										Gained hands-on experience with industry-standard tools and techniques for safeguarding digital assets.
-										Enhanced understanding of network security, cryptography, and ethical hacking practices.</p>
-								</section>
-								<section>
-									<span class="icon solid major fa-cog"></span>
-									<h3>IT Certification</h3>
-									<p>Developed a solid foundation in IT infrastructure, including hardware, software, and network components.
-										Gained expertise in system administration, troubleshooting, and maintenance of IT systems.
-										Demonstrated ability to manage and optimize both Windows and Linux operating systems.
-										Acquired skills in user support, IT service management, and implementation of security protocols.
-										Enhanced knowledge of cloud computing, virtualization, and enterprise-level IT solutions.</p>
-								</section>
-								<section>
-									<span class="icon solid major fa-desktop"></span>
-									<h3>Apple Search Ads Certification </h3>
-									<p>Mastered the fundamentals of Apple Search Ads, including campaign creation, optimization, and performance analysis.
-										Developed skills in keyword research, audience targeting, and bid management to maximize ad visibility and efficiency.
-										Gained expertise in utilizing Apple Search Ads tools to drive user acquisition and enhance app visibility in the App Store.
-										Demonstrated ability to analyze and interpret campaign metrics to make data-driven decisions for continuous improvement.
-										Enhanced understanding of best practices for budgeting, creative optimization, and aligning ads with business objectives.</p>
-								</section>
-								<section>
-									<span class="icon solid major fa-link"></span>
-									<h3>Nordstrom</h3>
-									<p>Provided personalized styling services to customers, offering expert fashion advice and recommendations to enhance their shopping experience.
-										Assisted customers in selecting and fitting shoes, ensuring comfort, style, and proper sizing.
-										Maintained up-to-date knowledge of the latest fashion trends, product lines, and inventory to offer informed guidance.
-										Consistently achieved and exceeded sales targets through excellent customer service, relationship building, and effective cross-selling techniques.
-										Collaborated with team members to create visually appealing displays and ensure a well-organized and inviting sales floor.
-										Managed inventory, restocked merchandise, and handled customer transactions with accuracy and efficiency.</p>
-								</section>
-							
-						
-							</div>
-							<ul class="actions">
-							</ul>
-						</div>
-					</section>
+<div class="mile" style="position: absolute; left: 79.24%; top: 31.4%; width: 0; height: 0; animation-delay: 2.33s">
+<span class="hide-md" style="position: absolute; left: 0; bottom: 6px; width: 1px; height: 58px; background: #cfcfd6"></span>
+<div class="hide-md" style="position: absolute; left: 0; bottom: 68px; transform: translateX(-100%) translateX(8px); white-space: nowrap; display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-size: 12px; color: #6b6b70">Jun 2026</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 18px; color: #111111">Stanford SURF</span>
+</div>
+<span style="position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #ffffff; border: 1.5px solid #2f4fd8; box-sizing: border-box"></span>
+</div>
 
-				<!-- Three -->
-					<section id="three" class="wrapper style1 fade-up">
-						<div class="inner">
-							<h2>Get in touch</h2>
-							<p>I am always excited to connect with like-minded individuals, collaborate on innovative projects, and explore new opportunities. Whether you have a question, want to discuss a potential project, or just want to say hello, feel free to reach out!</p>
-							<div class="split style1">
-								<section>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="name">Name</label>
-												<input type="text" name="name" id="name" />
-											</div>
-											<div class="field half">
-												<label for="email">Email</label>
-												<input type="text" name="email" id="email" />
-											</div>
-											<div class="field">
-												<label for="message">Message</label>
-												<textarea name="message" id="message" rows="5"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><a href="" class="button submit">Send Message</a></li>
-										</ul>
-									</form>
-								</section>
-								<section>
-									<ul class="contact">
-										<li>
-										</li>
-										<li>
-											<h3>Social</h3>
-											<ul class="icons">
-												<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-												<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-												<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-												<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-												<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-											</ul>
-										</li>
-									</ul>
-								</section>
-							</div>
-						</div>
-					</section>
+<div class="mile" style="position: absolute; left: 85.84%; top: 29.0%; width: 0; height: 0; animation-delay: 2.49s">
+<span class="hide-md" style="position: absolute; left: 0; bottom: 6px; width: 1px; height: 26px; background: #cfcfd6"></span>
+<div class="hide-md" style="position: absolute; left: 0; bottom: 36px; transform: translateX(-8px); white-space: nowrap; display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-size: 12px; color: #6b6b70">Aug 2026</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 18px; color: #111111">UC Berkeley</span>
+</div>
+<span style="position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #ffffff; border: 1.5px solid #2f4fd8; box-sizing: border-box"></span>
+</div>
 
-			</div>
+<div class="mile" style="position: absolute; left: 98.50%; top: 9.4%; width: 0; height: 0; animation-delay: 2.80s">
+<span class="hide-md" style="position: absolute; left: 0; bottom: 6px; width: 1px; height: 58px; background: #cfcfd6"></span>
+<div class="hide-md" style="position: absolute; left: 0; bottom: 68px; transform: translateX(-100%) translateX(8px); white-space: nowrap; display: flex; flex-direction: column; line-height: 1.15">
+<span style="font-size: 12px; color: #6b6b70">Dec 2026</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 18px; color: #111111">Market Games</span>
+</div>
+<span style="position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #ffffff; border: 1.5px solid #2f4fd8; box-sizing: border-box"></span>
+</div>
 
-		<!-- Footer -->
-			<footer id="footer" class="wrapper style1-alt">
-				<div class="inner">
-					<ul class="menu">
-						<li>&copy; InnovationAI. All rights reserved.</li><li>
-					</ul>
-				</div>
-			</footer>
+<span class="blip" style="position: absolute; left: 98.5%; top: 9.4%; margin-left: -5px; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: #2f4fd8"></span>
+</div>
+</div>
+</section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+<section aria-label="Highlights" style="background: #111111; color: #ffffff; overflow: hidden; border-top: 1px solid #111111">
+<div class="tape" style="display: flex; width: max-content">
 
-	</body>
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">6 / 6</span>
+<span style="font-size: 13px; color: #a6a6ad">unseen objects identified · Stanford SURF</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">≈2 cm</span>
+<span style="font-size: 13px; color: #a6a6ad">robot arm tracking accuracy</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">18</span>
+<span style="font-size: 13px; color: #a6a6ad">trading-interview games shipped</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">15+</span>
+<span style="font-size: 13px; color: #a6a6ad">equity pairs tested for cointegration</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">4</span>
+<span style="font-size: 13px; color: #a6a6ad">scholarships</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">100+</span>
+<span style="font-size: 13px; color: #a6a6ad">STEM students supported through MESA</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">$600K+</span>
+<span style="font-size: 13px; color: #a6a6ad">in sales at Nordstrom</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">UC Berkeley</span>
+<span style="font-size: 13px; color: #a6a6ad">Applied Mathematics</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">6 / 6</span>
+<span style="font-size: 13px; color: #a6a6ad">unseen objects identified · Stanford SURF</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">≈2 cm</span>
+<span style="font-size: 13px; color: #a6a6ad">robot arm tracking accuracy</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">18</span>
+<span style="font-size: 13px; color: #a6a6ad">trading-interview games shipped</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">15+</span>
+<span style="font-size: 13px; color: #a6a6ad">equity pairs tested for cointegration</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">4</span>
+<span style="font-size: 13px; color: #a6a6ad">scholarships</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">100+</span>
+<span style="font-size: 13px; color: #a6a6ad">STEM students supported through MESA</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">$600K+</span>
+<span style="font-size: 13px; color: #a6a6ad">in sales at Nordstrom</span>
+</div>
+
+<div style="display: flex; align-items: baseline; gap: 10px; padding: 16px 34px 16px 0; white-space: nowrap">
+<span style="color: #7f86ff; font-size: 11px">▲</span>
+<span style="font-family: 'Instrument Serif', Georgia, serif; font-size: 24px; line-height: 1">UC Berkeley</span>
+<span style="font-size: 13px; color: #a6a6ad">Applied Mathematics</span>
+</div>
+
+</div>
+</section>
+
+<section id="research" style="background: #0e0e10; color: #ffffff; border-top: 1px solid #2b2b30; padding: clamp(72px, 9vw, 128px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 80px">
+<div class="stick" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Research</h2>
+<p style="margin: 0; font-size: 14px; color: #9d9da6">Stanford SURF, Summer 2026</p>
+</div>
+<div style="flex: 3 1 600px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(28px, 3.4vw, 38px); line-height: 1.1; text-wrap: balance">Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation</h3>
+<p style="margin: 0; font-size: 15px; color: #9d9da6">Francisco Marquez, Cherie Ho, Alberta Longhini, Jeannette Bohg · Interactive Perception and Robot Learning Lab, Department of Computer Science, Stanford University</p>
+<p style="margin: 0; font-size: 17px; color: #d4d4d9; max-width: 40em">How can a robot find and reach for an object it has never seen before, with no retraining? I built a Sense → Plan → Act pipeline on a simulated Franka Emika Panda in MuJoCo: SAM 3 segments objects from a text prompt, RGB-D data is fused into a 3D point cloud to measure each one, and damped-least-squares differential IK with null-space control moves the arm, with zero labeled training examples.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px; font-weight: 500">
+<a href="https://github.com/frankiemarquez/mujoco-pointcloud" style="padding: 10px 0; color: #ffffff">View code ↗</a>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border-top: 1px solid #2b2b30">
+<div style="padding: 22px 24px 0 0"><p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 56px; line-height: 1">6 / 6</p><p style="margin: 6px 0 0; color: #9d9da6; font-size: 15px">objects found from a description alone, like "the blue cylinder"</p></div>
+<div style="padding: 22px 24px 0 0"><p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 56px; line-height: 1">≈2 cm</p><p style="margin: 6px 0 0; color: #9d9da6; font-size: 15px">hand-to-target distance while tracing a circle</p></div>
+<div style="padding: 22px 24px 0 0"><p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 56px; line-height: 1">5×</p><p style="margin: 6px 0 0; color: #9d9da6; font-size: 15px">faster rendering after finding shadows, not image size, were the slowdown</p></div>
+</div>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="zoom" style="border: 1px solid #2b2b30; box-shadow: 0 30px 80px -30px rgba(0,0,0,.8)"><img src="images/surf-poster.jpg" alt="Research poster: Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation" style="display: block; width: 100%; height: auto; aspect-ratio: 3 / 2"></div>
+<figcaption style="font-size: 14px; color: #9d9da6">Research poster, presented at the end of Stanford's Summer Undergraduate Research Fellowship (SURF).</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="projects" style="padding: clamp(72px, 9vw, 128px) max(6vw, 20px) 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px 80px">
+<h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Projects</h2>
+<div style="flex: 3 1 600px; display: flex; flex-direction: column; border-top: 1px solid #111111">
+
+<article style="padding: 30px 0 32px; border-bottom: 1px solid #ececec; display: flex; flex-direction: column; gap: 10px">
+<div class="zoom" style="border: 1px solid #ececec; margin-bottom: 14px"><img src="images/market-games.jpg" alt="Market Games home page" style="display: block; width: 100%; height: auto; aspect-ratio: 14 / 11; object-fit: cover; object-position: top"></div>
+<p style="margin: 0; font-size: 13px; color: #6b6b70">Web app · Trading-interview practice</p>
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1">Market Games</h3>
+<p style="margin: 0; color: #3a3a3e; max-width: 40em">A site of 18 browser games for quant trading interview prep: a market-making interviewer, options and expected-value drills, ETF arbitrage, card and dice markets, Fermi estimation, Higher or Lower with Kelly bet sizing, and a Zetamac-style mental math sprint. Includes a daily challenge, an interview mode, and accounts and progress tracking built on Firebase Authentication and Cloud Firestore.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">JavaScript · Firebase · GitHub Pages</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; font-weight: 500">
+<a href="https://frankiemarquez.github.io/market-games/" style="padding: 10px 0">Play it ↗</a><a href="https://github.com/frankiemarquez/market-games" style="padding: 10px 0">Code ↗</a>
+</div>
+</div>
+</article>
+
+<article style="padding: 30px 0 32px; border-bottom: 1px solid #ececec; display: flex; flex-direction: column; gap: 10px">
+
+<p style="margin: 0; font-size: 13px; color: #6b6b70">Quantitative finance</p>
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1">Statistical Arbitrage &amp; Pairs Trading</h3>
+<p style="margin: 0; color: #3a3a3e; max-width: 40em">A pipeline analyzing 15+ equity pairs with Engle–Granger cointegration tests and rolling z-score signals, backtesting mean-reversion strategies on separate training, validation and test periods to minimize look-ahead bias.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Python · Pandas · NumPy</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; font-weight: 500">
+<a href="#demo" style="padding: 10px 0">Try the demo</a><a href="https://github.com/frankiemarquez/pairs-trading-backtester" style="padding: 10px 0">Code ↗</a>
+</div>
+</div>
+</article>
+
+<article style="padding: 30px 0 32px; border-bottom: 1px solid #ececec; display: flex; flex-direction: column; gap: 10px">
+
+<p style="margin: 0; font-size: 13px; color: #6b6b70">Machine learning research · Algoverse</p>
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1">Evaluating ML Model Behavior</h3>
+<p style="margin: 0; color: #3a3a3e; max-width: 40em">Experiments comparing data processing techniques and model performance across configurations, with findings used to guide model improvements.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Python · Machine learning</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; font-weight: 500">
+
+</div>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="demo" style="background: #f5f5f2; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 80px">
+<h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Pairs trading, <em>live</em></h2>
+<p style="flex: 3 1 600px; margin: 0; color: #3a3a3e; font-size: 17px; max-width: 40em">A small version of my statistical arbitrage method. The hedge ratio is fit by least squares on the first 100 days only, then the strategy trades the next 160 out of sample: it enters when the spread's rolling z-score crosses the threshold and exits as it reverts toward zero. Try raising costs or loading new samples: not every pair makes money.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 36px 80px; align-items: flex-start; border-top: 1px solid #111111; padding-top: 32px">
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Entry threshold, |z|</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+
+<button type="button" data-on="click:0" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
+
+
+<button type="button" data-on="click:1" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.5</button>
+
+<button type="button" data-on="click:2" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">2.0</button>
+
+
+
+<button type="button" data-on="click:3" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">2.5</button>
+
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Rolling window, days</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+
+<button type="button" data-on="click:4" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">20</button>
+
+<button type="button" data-on="click:5" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">30</button>
+
+
+
+<button type="button" data-on="click:6" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">60</button>
+
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Cost per round trip, spread pts</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+
+
+<button type="button" data-on="click:7" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">None</button>
+
+<button type="button" data-on="click:8" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">0.5</button>
+
+
+
+<button type="button" data-on="click:9" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">1.0</button>
+
+</div>
+</div>
+<button type="button" data-on="click:10" style="align-self: flex-start; min-height: 44px; padding: 0 2px; font: inherit; font-size: 15px; font-weight: 500; border: 0; border-bottom: 1px solid #111111; background: transparent; color: #111111; cursor: pointer">New price sample, #9</button>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-top: 22px; border-top: 1px solid #ececec">
+<div><dt style="font-size: 13px; color: #6b6b70">Round trips</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">6</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">Win rate</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">83%</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">P&amp;L, spread pts</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">+5.8</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">Sharpe, annualized</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">0.95</dd></div>
+</dl>
+</div>
+<div style="flex: 3 1 560px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-size: 13px; color: #6b6b70">
+<span style="color: #111111; font-weight: 500">Spread z-score, out of sample</span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 16px"><span><span style="color: #2f4fd8; font-weight: 600">|</span> long spread</span><span><span style="color: #a0a0a6; font-weight: 600">|</span> short spread</span><span>dashed: ±2.0 entry</span></span>
+</div>
+<div style="position: relative; height: 210px">
+<svg viewBox="0 0 1000 220" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Rolling z-score of the spread with entry thresholds and trade entries">
+<path d="M50.3 10 L50.3 210 M119.5 10 L119.5 210 M899.4 10 L899.4 210 " stroke="#2f4fd8" stroke-width="1.5" opacity="0.6" vector-effect="non-scaling-stroke"></path>
+<path d="M540.9 10 L540.9 210 M628.9 10 L628.9 210 M704.4 10 L704.4 210 " stroke="#a0a0a6" stroke-width="1.5" opacity="0.8" vector-effect="non-scaling-stroke"></path>
+<line x1="0" y1="110" x2="1000" y2="110" stroke="#d8d8dc" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="60.0" x2="1000" y2="60.0" stroke="#8a8a90" stroke-width="1" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="160.0" x2="1000" y2="160.0" stroke="#8a8a90" stroke-width="1" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"></line>
+<path d="M0.0 134.9 L6.3 137.1 L12.6 132.5 L18.9 120.7 L25.2 114.4 L31.4 150.2 L37.7 139.1 L44.0 143.3 L50.3 167.4 L56.6 148.4 L62.9 135.3 L69.2 141.3 L75.5 91.6 L81.8 96.1 L88.1 84.0 L94.3 71.5 L100.6 71.6 L106.9 114.8 L113.2 151.8 L119.5 165.8 L125.8 144.6 L132.1 111.8 L138.4 87.2 L144.7 75.3 L150.9 63.3 L157.2 76.1 L163.5 64.8 L169.8 84.3 L176.1 100.7 L182.4 80.8 L188.7 83.7 L195.0 76.6 L201.3 85.2 L207.5 87.8 L213.8 101.3 L220.1 91.5 L226.4 81.0 L232.7 63.6 L239.0 79.9 L245.3 70.4 L251.6 71.4 L257.9 88.7 L264.2 102.3 L270.4 126.8 L276.7 134.9 L283.0 128.2 L289.3 143.4 L295.6 145.9 L301.9 129.8 L308.2 130.9 L314.5 96.0 L320.8 144.4 L327.0 154.0 L333.3 141.9 L339.6 109.4 L345.9 111.1 L352.2 106.0 L358.5 101.5 L364.8 104.8 L371.1 111.0 L377.4 120.8 L383.6 135.2 L389.9 143.8 L396.2 147.2 L402.5 135.8 L408.8 144.8 L415.1 133.4 L421.4 143.7 L427.7 128.3 L434.0 153.8 L440.3 140.8 L446.5 125.1 L452.8 111.3 L459.1 105.1 L465.4 90.5 L471.7 79.1 L478.0 84.0 L484.3 78.8 L490.6 80.2 L496.9 82.6 L503.1 81.8 L509.4 80.9 L515.7 73.7 L522.0 97.0 L528.3 69.0 L534.6 71.4 L540.9 55.8 L547.2 62.5 L553.5 71.3 L559.7 53.6 L566.0 70.7 L572.3 93.4 L578.6 97.1 L584.9 74.6 L591.2 77.7 L597.5 84.0 L603.8 104.0 L610.1 91.3 L616.4 95.4 L622.6 66.0 L628.9 54.5 L635.2 55.9 L641.5 38.8 L647.8 67.4 L654.1 62.6 L660.4 57.6 L666.7 65.1 L673.0 84.4 L679.2 67.0 L685.5 103.2 L691.8 78.2 L698.1 62.2 L704.4 50.5 L710.7 39.3 L717.0 41.4 L723.3 45.9 L729.6 57.7 L735.8 64.3 L742.1 71.5 L748.4 62.5 L754.7 67.8 L761.0 75.1 L767.3 79.2 L773.6 87.2 L779.9 85.7 L786.2 80.2 L792.5 87.1 L798.7 86.3 L805.0 104.1 L811.3 111.1 L817.6 124.5 L823.9 122.7 L830.2 128.0 L836.5 115.3 L842.8 123.6 L849.1 126.9 L855.3 134.6 L861.6 143.7 L867.9 141.2 L874.2 137.3 L880.5 139.4 L886.8 143.5 L893.1 149.2 L899.4 160.3 L905.7 151.8 L911.9 151.2 L918.2 155.3 L924.5 155.3 L930.8 154.6 L937.1 157.2 L943.4 148.8 L949.7 150.1 L956.0 146.4 L962.3 126.8 L968.6 118.6 L974.8 115.8 L981.1 104.1 L987.4 103.3 L993.7 117.6 L1000.0 116.3" fill="none" stroke="#111111" stroke-width="1.4" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<span style="font-size: 13px; color: #111111; font-weight: 500; padding-top: 10px; border-top: 1px solid #ececec">Cumulative P&amp;L, out of sample</span>
+<div style="position: relative; height: 150px">
+<svg viewBox="0 0 1000 220" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Cumulative profit and loss of the strategy">
+<line x1="0" y1="193.5" x2="1000" y2="193.5" stroke="#d8d8dc" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<path d="M0.0 193.5 L6.3 193.5 L12.6 193.5 L18.9 193.5 L25.2 193.5 L31.4 193.5 L37.7 193.5 L44.0 193.5 L50.3 200.0 L56.6 178.7 L62.9 162.3 L69.2 172.0 L75.5 117.1 L81.8 117.1 L88.1 117.1 L94.3 117.1 L100.6 117.1 L106.9 117.1 L113.2 117.1 L119.5 123.6 L125.8 99.6 L132.1 65.1 L138.4 65.1 L144.7 65.1 L150.9 65.1 L157.2 65.1 L163.5 65.1 L169.8 65.1 L176.1 65.1 L182.4 65.1 L188.7 65.1 L195.0 65.1 L201.3 65.1 L207.5 65.1 L213.8 65.1 L220.1 65.1 L226.4 65.1 L232.7 65.1 L239.0 65.1 L245.3 65.1 L251.6 65.1 L257.9 65.1 L264.2 65.1 L270.4 65.1 L276.7 65.1 L283.0 65.1 L289.3 65.1 L295.6 65.1 L301.9 65.1 L308.2 65.1 L314.5 65.1 L320.8 65.1 L327.0 65.1 L333.3 65.1 L339.6 65.1 L345.9 65.1 L352.2 65.1 L358.5 65.1 L364.8 65.1 L371.1 65.1 L377.4 65.1 L383.6 65.1 L389.9 65.1 L396.2 65.1 L402.5 65.1 L408.8 65.1 L415.1 65.1 L421.4 65.1 L427.7 65.1 L434.0 65.1 L440.3 65.1 L446.5 65.1 L452.8 65.1 L459.1 65.1 L465.4 65.1 L471.7 65.1 L478.0 65.1 L484.3 65.1 L490.6 65.1 L496.9 65.1 L503.1 65.1 L509.4 65.1 L515.7 65.1 L522.0 65.1 L528.3 65.1 L534.6 65.1 L540.9 71.6 L547.2 67.1 L553.5 56.9 L559.7 97.7 L566.0 72.9 L572.3 32.4 L578.6 27.8 L584.9 74.0 L591.2 72.7 L597.5 63.9 L603.8 35.5 L610.1 35.5 L616.4 35.5 L622.6 35.5 L628.9 42.0 L635.2 45.6 L641.5 89.4 L647.8 46.5 L654.1 62.0 L660.4 81.2 L666.7 74.9 L673.0 41.6 L679.2 81.9 L685.5 20.0 L691.8 20.0 L698.1 20.0 L704.4 26.5 L710.7 76.2 L717.0 102.3 L723.3 119.1 L729.6 103.2 L735.8 97.0 L742.1 83.8 L748.4 133.3 L754.7 128.1 L761.0 109.4 L767.3 101.1 L773.6 76.5 L779.9 88.5 L786.2 116.6 L792.5 95.7 L798.7 103.6 L805.0 53.8 L811.3 53.8 L817.6 53.8 L823.9 53.8 L830.2 53.8 L836.5 53.8 L842.8 53.8 L849.1 53.8 L855.3 53.8 L861.6 53.8 L867.9 53.8 L874.2 53.8 L880.5 53.8 L886.8 53.8 L893.1 53.8 L899.4 60.3 L905.7 48.5 L911.9 55.7 L918.2 78.3 L924.5 90.3 L930.8 100.7 L937.1 119.9 L943.4 101.9 L949.7 114.3 L956.0 110.5 L962.3 55.5 L968.6 41.9 L974.8 41.9 L981.1 41.9 L987.4 41.9 L993.7 41.9 L1000.0 41.9" fill="none" stroke="#2f4fd8" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<p style="margin: 0; font-size: 13px; color: #6b6b70">Simulated prices for illustration. Costs are charged as set above, and the true hedge ratio drifts slowly after the fit, as real ones do, so some samples lose money. The full backtester on real equity pairs is <a href="https://github.com/frankiemarquez/pairs-trading-backtester">on GitHub</a>.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="experience" style="padding: clamp(64px, 8vw, 112px) max(6vw, 20px) 0">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px 80px">
+<h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Experience</h2>
+<div style="flex: 3 1 600px; display: flex; flex-direction: column; border-left: 1px solid #d8d8dc; padding-left: 28px; margin-left: 4px">
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Jun – Aug 2026</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">SURF Undergraduate Researcher</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Stanford University · Interactive Perception and Robot Learning Lab (IPRL) · Advised by Prof. Jeannette Bohg</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Built a sense–plan–act pipeline for a simulated 7-DoF Franka Panda (MuJoCo) that finds and reaches for unseen objects from text queries, with no labeled training data.</li><li>Fused RGB-D images into 3D point clouds and combined SAM 3 segmentation with plane removal and clustering, identifying 6/6 test objects from color and shape alone.</li><li>Implemented damped-least-squares differential IK with null-space control, tracking targets within ~2 cm.</li><li>Presented the SURF poster “Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation.”</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Jun 2025 – May 2026</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">AI/ML Researcher</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Algoverse AI Research</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Investigated machine learning model behavior in Python, evaluating data processing techniques and model performance across experimental configurations.</li><li>Collaborated with researchers to interpret results and identify opportunities for model improvement.</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Foothill College</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">President, previously Co-President</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Foothill College Computer Science Club</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Took over club leadership when several officers transferred.</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Mar 2025 – Jun 2026</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">Calculus, C++ &amp; Python Tutor</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Foothill College · Los Altos, CA</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Tutored students in calculus, C++ and Python through individual and group instruction.</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Sep 2024 – Jun 2026</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">MESA Administrative Assistant &amp; Peer Leader</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Foothill College · Los Altos, CA</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Managed student records and analyzed program data with spreadsheets and databases to support 100+ STEM students.</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">Jun – Sep 2025</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">Systems Technologist, IT Intern</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">SamCERA · Redwood City, CA</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Supported systems, networking and AWS cloud services; managed SQL database operations and data backups.</li>
+</ul>
+</div>
+</div>
+
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 4px 32px; padding: 6px 0 34px">
+<span style="position: absolute; left: -34px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: #ffffff; border: 2px solid #2f4fd8; box-sizing: border-box"></span>
+<p style="flex: 0 0 160px; margin: 0; font-size: 14px; color: #6b6b70">May 2024 – Jun 2025</p>
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">Sales Associate</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Nordstrom · Palo Alto, CA</p>
+<ul style="margin: 8px 0 0; padding-left: 18px; color: #6b6b70; font-size: 15px; display: flex; flex-direction: column; gap: 4px">
+<li>Generated over $600,000 in sales by exceeding performance targets through customer engagement.</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="education" style="padding: clamp(72px, 9vw, 128px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px 80px">
+<h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Education</h2>
+<div style="flex: 3 1 600px; display: flex; flex-direction: column; gap: 28px; border-top: 1px solid #111111; padding-top: 26px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px 32px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">University of California, Berkeley</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Bachelor's, Mathematics (Applied)</p>
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Aug 2026 – Jun 2028</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h3 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2">Foothill College</h3>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e">Associate's, Computer Science &amp; Mathematics</p>
+<p style="margin: 0; font-size: 14px; color: #6b6b70">2024 – 2026</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #3a3a3e"><span style="color: #6b6b70">Coursework:</span> Calculus 1A–D, Linear Algebra, Discrete Mathematics, Object-Oriented Programming (C++/Python), Computer Architecture, Linux</p>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 24px; border-top: 1px solid #ececec">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Scholarships</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 6px 32px; font-family: 'Instrument Serif', Georgia, serif; font-size: 21px; line-height: 1.3">
+<li>Peninsula College Fund (PCF) Scholar</li>
+<li>Jobs for Youth (JFY) Al Taglia Scholarship</li>
+<li>Foothill Anita Manwani-Bhagat &amp; Arjun Bhagat Scholarship</li>
+<li>Foothill Robert and Patti Henshel Great Perseverance Scholarship</li>
+</ul>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px 32px; padding-top: 24px; border-top: 1px solid #ececec">
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 14px; color: #6b6b70">Mathematics</p><p style="margin: 0; font-size: 15px">Linear algebra, time-series analysis, cointegration, computational geometry, 3D transformations</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 14px; color: #6b6b70">Programming</p><p style="margin: 0; font-size: 15px">Python, C++, SQL, JavaScript, Linux</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 14px; color: #6b6b70">Libraries &amp; tools</p><p style="margin: 0; font-size: 15px">Pandas, NumPy, MuJoCo, SAM 3, Firebase, AWS</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #111111; color: #ffffff; padding: clamp(72px, 9vw, 120px) max(6vw, 20px) 40px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(48px, 7vw, 88px); line-height: 0.95">Let's <em>talk.</em></h2>
+<p style="margin: 0; font-size: 17px; color: #b4b4ba; max-width: 34em">Open to internships and research in quantitative finance, machine learning and robotics.</p>
+<a href="mailto:frnkiemarquez@gmail.com" style="align-self: flex-start; color: #ffffff; font-family: 'Instrument Serif', Georgia, serif; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.3; overflow-wrap: anywhere">frnkiemarquez@gmail.com</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 28px; padding-top: 20px; border-top: 1px solid #2c2c30; font-size: 14px; color: #8e8e95">
+<span style="padding: 10px 0">© 2026 Francisco Marquez</span>
+<div style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a href="https://www.linkedin.com/in/frankiemarquez/" style="color: #ffffff; padding: 10px 0">LinkedIn</a>
+<a href="https://github.com/frankiemarquez" style="color: #ffffff; padding: 10px 0">GitHub</a>
+<a href="Francisco_Marquez_Resume.pdf" style="color: #ffffff; padding: 10px 0">Resume</a>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+<script type="text/template" id="demo-tpl"><section id="demo" style="background: #f5f5f2; margin-top: clamp(72px, 9vw, 128px); padding: clamp(64px, 8vw, 112px) max(6vw, 20px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 20px 80px">
+<h2 class="stick" style="flex: 1 1 240px; margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1">Pairs trading, <em>live</em></h2>
+<p style="flex: 3 1 600px; margin: 0; color: #3a3a3e; font-size: 17px; max-width: 40em">A small version of my statistical arbitrage method. The hedge ratio is fit by least squares on the first 100 days only, then the strategy trades the next 160 out of sample: it enters when the spread's rolling z-score crosses the threshold and exits as it reverts toward zero. Try raising costs or loading new samples: not every pair makes money.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 36px 80px; align-items: flex-start; border-top: 1px solid #111111; padding-top: 32px">
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Entry threshold, |z|</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{entryOpts}}" as="o" hint-placeholder-count="4">
+<sc-if value="{{o.sel}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">{{o.label}}</button></sc-if>
+<sc-if value="{{o.off}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">{{o.label}}</button></sc-if>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Rolling window, days</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{lookOpts}}" as="o" hint-placeholder-count="3">
+<sc-if value="{{o.sel}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">{{o.label}}</button></sc-if>
+<sc-if value="{{o.off}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">{{o.label}}</button></sc-if>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; color: #6b6b70">Cost per round trip, spread pts</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{costOpts}}" as="o" hint-placeholder-count="3">
+<sc-if value="{{o.sel}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #111111; background: #111111; color: #ffffff; cursor: pointer">{{o.label}}</button></sc-if>
+<sc-if value="{{o.off}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{o.pick}}" style="min-width: 52px; min-height: 44px; padding: 0 14px; font: inherit; font-size: 15px; border-radius: 999px; border: 1px solid #d8d8dc; background: #ffffff; color: #111111; cursor: pointer">{{o.label}}</button></sc-if>
+</sc-for>
+</div>
+</div>
+<button type="button" onClick="{{reseed}}" style="align-self: flex-start; min-height: 44px; padding: 0 2px; font: inherit; font-size: 15px; font-weight: 500; border: 0; border-bottom: 1px solid #111111; background: transparent; color: #111111; cursor: pointer">New price sample, #{{seed}}</button>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding-top: 22px; border-top: 1px solid #ececec">
+<div><dt style="font-size: 13px; color: #6b6b70">Round trips</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">{{trades}}</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">Win rate</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">{{winRate}}</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">P&amp;L, spread pts</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">{{pnl}}</dd></div>
+<div><dt style="font-size: 13px; color: #6b6b70">Sharpe, annualized</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 40px; line-height: 1.1">{{sharpe}}</dd></div>
+</dl>
+</div>
+<div style="flex: 3 1 560px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-size: 13px; color: #6b6b70">
+<span style="color: #111111; font-weight: 500">Spread z-score, out of sample</span>
+<span style="display: flex; flex-wrap: wrap; gap: 4px 16px"><span><span style="color: {{accent}}; font-weight: 600">|</span> long spread</span><span><span style="color: #a0a0a6; font-weight: 600">|</span> short spread</span><span>dashed: ±{{entryLabel}} entry</span></span>
+</div>
+<div style="position: relative; height: 210px">
+<svg viewBox="0 0 1000 220" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Rolling z-score of the spread with entry thresholds and trade entries">
+<path d="{{longTicks}}" stroke="{{accent}}" stroke-width="1.5" opacity="0.6" vector-effect="non-scaling-stroke"></path>
+<path d="{{shortTicks}}" stroke="#a0a0a6" stroke-width="1.5" opacity="0.8" vector-effect="non-scaling-stroke"></path>
+<line x1="0" y1="110" x2="1000" y2="110" stroke="#d8d8dc" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="{{bandHi}}" x2="1000" y2="{{bandHi}}" stroke="#8a8a90" stroke-width="1" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="{{bandLo}}" x2="1000" y2="{{bandLo}}" stroke="#8a8a90" stroke-width="1" stroke-dasharray="4 5" vector-effect="non-scaling-stroke"></line>
+<path d="{{zPath}}" fill="none" stroke="#111111" stroke-width="1.4" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<span style="font-size: 13px; color: #111111; font-weight: 500; padding-top: 10px; border-top: 1px solid #ececec">Cumulative P&amp;L, out of sample</span>
+<div style="position: relative; height: 150px">
+<svg viewBox="0 0 1000 220" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Cumulative profit and loss of the strategy">
+<line x1="0" y1="{{eqZero}}" x2="1000" y2="{{eqZero}}" stroke="#d8d8dc" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<path d="{{eqPath}}" fill="none" stroke="{{accent}}" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+</svg>
+</div>
+<p style="margin: 0; font-size: 13px; color: #6b6b70">Simulated prices for illustration. Costs are charged as set above, and the true hedge ratio drifts slowly after the fit, as real ones do, so some samples lose money. The full backtester on real equity pairs is <a href="https://github.com/frankiemarquez/pairs-trading-backtester">on GitHub</a>.</p>
+</div>
+</div>
+</div>
+</section></script>
+<script>
+function getPath(scope, path) {
+  path = path.trim();
+  if (path === 'true') return true;
+  if (path === 'false') return false;
+  return path.split('.').reduce((o, k) => (o == null ? undefined : o[k]), scope);
+}
+function esc(v) {
+  return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function holes(text, scope, handlers) {
+  text = text.replace(/\s+hint-[\w-]+="[^"]*"/g, '');
+  text = text.replace(/\son([A-Z]\w*)="\{\{([^}]+)\}\}"/g, (m, ev, p) => {
+    handlers.push(getPath(scope, p));
+    return ' data-on="' + ev.toLowerCase() + ':' + (handlers.length - 1) + '"';
+  });
+  return text.replace(/\{\{([^}]+)\}\}/g, (m, p) => esc(getPath(scope, p)));
+}
+function render(tpl, scope, handlers) {
+  let out = '', i = 0;
+  const open = /<sc-(for|if)\b([^>]*)>/g;
+  for (;;) {
+    open.lastIndex = i;
+    const m = open.exec(tpl);
+    if (!m) { out += holes(tpl.slice(i), scope, handlers); break; }
+    out += holes(tpl.slice(i, m.index), scope, handlers);
+    const tag = m[1];
+    const rx = new RegExp('<sc-' + tag + '\\b[^>]*>|</sc-' + tag + '>', 'g');
+    rx.lastIndex = open.lastIndex;
+    let depth = 1, mm;
+    while ((mm = rx.exec(tpl))) { depth += mm[0].charAt(1) === '/' ? -1 : 1; if (!depth) break; }
+    const inner = tpl.slice(open.lastIndex, mm.index);
+    i = rx.lastIndex;
+    const attr = (name) => { const a = m[2].match(new RegExp(name + '="([^"]*)"')); return a ? a[1] : ''; };
+    if (tag === 'for') {
+      const list = getPath(scope, attr('list').replace(/[{}]/g, '')) || [];
+      const as = attr('as');
+      list.forEach((it, k) => { out += render(inner, Object.assign({}, scope, { [as]: it, $index: k }), handlers); });
+    } else if (getPath(scope, attr('value').replace(/[{}]/g, ''))) {
+      out += render(inner, scope, handlers);
+    }
+  }
+  return out;
+}
+
+class DCLogic { constructor(p) { this.props = p || {}; this.state = {}; } setState(o) { Object.assign(this.state, o); draw(); } }
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { entry: 2, look: 30, seed: 9, cost: 0.5 };
+  }
+  demo() {
+    const { entry, look, seed, cost } = this.state;
+    let s = (seed * 2654435761) % 2147483647 || 1;
+    const rnd = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    const gauss = () => { let u = 0; while (!u) u = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * rnd()); };
+    const N = 260, T = 100, M = N - T, x = [], y = [];
+    let px = 100, e = 0;
+    for (let i = 0; i < N; i++) { px += gauss() * 1.1; e = 0.95 * e + gauss(); x.push(px); y.push((0.8 + (i > T ? 0.0005 * (i - T) : 0)) * px + 20 + e); }
+    let mx = 0, my = 0;
+    for (let i = 0; i < T; i++) { mx += x[i]; my += y[i]; }
+    mx /= T; my /= T;
+    let cxy = 0, cxx = 0;
+    for (let i = 0; i < T; i++) { cxy += (x[i] - mx) * (y[i] - my); cxx += (x[i] - mx) ** 2; }
+    const beta = cxy / cxx, c = my - beta * mx;
+    const sp = y.map((v, i) => v - beta * x[i] - c);
+    const X = (i) => ((i - T) / (M - 1) * 1000).toFixed(1);
+    const zY = (z) => (110 - Math.max(-4, Math.min(4, z)) / 4 * 100).toFixed(1);
+    let pos = 0, cum = 0, open = 0, wins = 0, trades = 0;
+    const z = [], eq = [], rets = [];
+    let longTicks = '', shortTicks = '';
+    for (let i = T; i < N; i++) {
+      const w = sp.slice(i - look + 1, i + 1);
+      const m = w.reduce((a, b) => a + b, 0) / w.length;
+      const sd = Math.sqrt(w.reduce((a, b) => a + (b - m) ** 2, 0) / w.length) || 1;
+      const zi = (sp[i] - m) / sd;
+      let r = pos * (sp[i] - sp[i - 1]);
+      if (pos === 0) {
+        if (zi > entry) { pos = -1; open = 0; r -= cost / 2; shortTicks += 'M' + X(i) + ' 10 L' + X(i) + ' 210 '; }
+        else if (zi < -entry) { pos = 1; open = 0; r -= cost / 2; longTicks += 'M' + X(i) + ' 10 L' + X(i) + ' 210 '; }
+        open += r;
+      } else if ((pos === 1 && zi > -0.5) || (pos === -1 && zi < 0.5)) {
+        r -= cost / 2; open += r; trades++; if (open > 0) wins++; pos = 0;
+      } else { open += r; }
+      cum += r; rets.push(r);
+      z.push(zi); eq.push(cum);
+    }
+    const mean = rets.reduce((a, b) => a + b, 0) / rets.length;
+    const sdr = Math.sqrt(rets.reduce((a, b) => a + (b - mean) ** 2, 0) / rets.length);
+    const lo = Math.min(0, ...eq), hi = Math.max(0, ...eq), span = (hi - lo) || 1;
+    const eY = (v) => (200 - (v - lo) / span * 180).toFixed(1);
+    return {
+      zPath: 'M' + z.map((v, k) => X(k + T) + ' ' + zY(v)).join(' L'),
+      eqPath: 'M' + eq.map((v, k) => X(k + T) + ' ' + eY(v)).join(' L'),
+      eqZero: eY(0),
+      bandHi: zY(entry), bandLo: zY(-entry),
+      longTicks: longTicks || 'M0 0', shortTicks: shortTicks || 'M0 0',
+      trades: String(trades),
+      winRate: trades ? Math.round(wins / trades * 100) + '%' : '–',
+      pnl: (cum >= 0 ? '+' : '−') + Math.abs(cum).toFixed(1),
+      sharpe: sdr ? (mean / sdr * Math.sqrt(252)).toFixed(2) : '–'
+    };
+  }
+  hero() {
+    let s = 20261213;
+    const rnd = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    const n = 180, ys = [];
+    let v = 0;
+    for (let i = 0; i < n; i++) { v += (rnd() - 0.47) * 1.6 + (i > 120 ? 0.25 : 0); ys.push(v); }
+    const lo = Math.min(...ys), hi = Math.max(...ys);
+    const Y = (y) => 150 - (y - lo) / (hi - lo) * 135;
+    const pts = ys.map((y, i) => (i / (n - 1) * 985).toFixed(1) + ' ' + Y(y).toFixed(1));
+    const line = 'M' + pts.join(' L');
+    const marks = [
+      { m: 4, when: 'Sep 2024', name: 'MESA peer leader', up: 0 },
+      { m: 13, when: 'Jun 2025', name: 'Algoverse AI research', up: 1 },
+      { m: 25, when: 'Jun 2026', name: 'Stanford SURF', up: 1, al: 'r' },
+      { m: 27, when: 'Aug 2026', name: 'UC Berkeley', up: 0, al: 'l' },
+      { m: 31, when: 'Dec 2026', name: 'Market Games', up: 1, end: true }
+    ];
+    const miles = marks.map((k, j) => {
+      const i = Math.round(k.m / 31 * (n - 1));
+      const lead = k.up ? 58 : 26;
+      return { when: k.when, name: k.name, x: (i / (n - 1) * 98.5).toFixed(2) + '%', y: (Y(ys[i]) / 160 * 100).toFixed(1) + '%',
+        lead: lead + 'px', lift: (lead + 10) + 'px', tx: (k.end || k.al === 'r') ? 'translateX(-100%) translateX(8px)' : ((j === 0 || k.al === 'l') ? 'translateX(-8px)' : 'translateX(-50%)'),
+        delay: (0.4 + i / (n - 1) * 2.4).toFixed(2) + 's' };
+    });
+    return { miles, heroLine: line, heroArea: line + ' L985 160 L0 160 Z', heroEndTop: (Y(ys[n - 1]) / 160 * 100).toFixed(1) + '%' };
+  }
+  renderVals() {
+    const tape = [
+      { v: '6 / 6', k: 'unseen objects identified · Stanford SURF' },
+      { v: '≈2 cm', k: 'robot arm tracking accuracy' },
+      { v: '18', k: 'trading-interview games shipped' },
+      { v: '15+', k: 'equity pairs tested for cointegration' },
+      { v: '4', k: 'scholarships' },
+      { v: '100+', k: 'STEM students supported through MESA' },
+      { v: '$600K+', k: 'in sales at Nordstrom' },
+      { v: 'UC Berkeley', k: 'Applied Mathematics' }
+    ];
+    const opts = (vals, key, fmt) => vals.map((v) => ({ label: fmt(v), sel: this.state[key] === v, off: this.state[key] !== v, pick: () => this.setState({ [key]: v }) }));
+    return {
+      ...this.demo(),
+      ...this.hero(),
+      tapeTwice: tape.concat(tape),
+      entryOpts: opts([1, 1.5, 2, 2.5], 'entry', (v) => v.toFixed(1)),
+      lookOpts: opts([20, 30, 60], 'look', (v) => String(v)),
+      costOpts: opts([0, 0.5, 1], 'cost', (v) => v === 0 ? 'None' : v.toFixed(1)),
+      entryLabel: this.state.entry.toFixed(1),
+      seed: String(this.state.seed),
+      reseed: () => this.setState({ seed: this.state.seed + 1 }),
+      accent: this.props.accent ?? '#2f4fd8',
+      projects: [
+        { kind: 'Web app · Trading-interview practice', title: 'Market Games', body: 'A site of 18 browser games for quant trading interview prep: a market-making interviewer, options and expected-value drills, ETF arbitrage, card and dice markets, Fermi estimation, Higher or Lower with Kelly bet sizing, and a Zetamac-style mental math sprint. Includes a daily challenge, an interview mode, and accounts and progress tracking built on Firebase Authentication and Cloud Firestore.', img: 'images/market-games.jpg', alt: 'Market Games home page', tags: 'JavaScript · Firebase · GitHub Pages', links: [ { label: 'Play it ↗', href: 'https://frankiemarquez.github.io/market-games/' }, { label: 'Code ↗', href: 'https://github.com/frankiemarquez/market-games' } ] },
+        { kind: 'Quantitative finance', title: 'Statistical Arbitrage & Pairs Trading', body: 'A pipeline analyzing 15+ equity pairs with Engle–Granger cointegration tests and rolling z-score signals, backtesting mean-reversion strategies on separate training, validation and test periods to minimize look-ahead bias.', img: '', tags: 'Python · Pandas · NumPy', links: [ { label: 'Try the demo', href: '#demo' }, { label: 'Code ↗', href: 'https://github.com/frankiemarquez/pairs-trading-backtester' } ] },
+        { kind: 'Machine learning research · Algoverse', title: 'Evaluating ML Model Behavior', body: 'Experiments comparing data processing techniques and model performance across configurations, with findings used to guide model improvements.', img: '', tags: 'Python · Machine learning', links: [] }
+      ],
+      timeline: [
+        { when: 'Jun – Aug 2026', role: 'SURF Undergraduate Researcher', org: 'Stanford University · Interactive Perception and Robot Learning Lab (IPRL) · Advised by Prof. Jeannette Bohg', points: [
+          'Built a sense–plan–act pipeline for a simulated 7-DoF Franka Panda (MuJoCo) that finds and reaches for unseen objects from text queries, with no labeled training data.',
+          'Fused RGB-D images into 3D point clouds and combined SAM 3 segmentation with plane removal and clustering, identifying 6/6 test objects from color and shape alone.',
+          'Implemented damped-least-squares differential IK with null-space control, tracking targets within ~2 cm.',
+          'Presented the SURF poster “Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation.”'] },
+        { when: 'Jun 2025 – May 2026', role: 'AI/ML Researcher', org: 'Algoverse AI Research', points: [
+          'Investigated machine learning model behavior in Python, evaluating data processing techniques and model performance across experimental configurations.',
+          'Collaborated with researchers to interpret results and identify opportunities for model improvement.'] },
+        { when: 'Foothill College', role: 'President, previously Co-President', org: 'Foothill College Computer Science Club', points: [
+          'Took over club leadership when several officers transferred.'] },
+        { when: 'Mar 2025 – Jun 2026', role: 'Calculus, C++ & Python Tutor', org: 'Foothill College · Los Altos, CA', points: [
+          'Tutored students in calculus, C++ and Python through individual and group instruction.'] },
+        { when: 'Sep 2024 – Jun 2026', role: 'MESA Administrative Assistant & Peer Leader', org: 'Foothill College · Los Altos, CA', points: [
+          'Managed student records and analyzed program data with spreadsheets and databases to support 100+ STEM students.'] },
+        { when: 'Jun – Sep 2025', role: 'Systems Technologist, IT Intern', org: 'SamCERA · Redwood City, CA', points: [
+          'Supported systems, networking and AWS cloud services; managed SQL database operations and data backups.'] },
+        { when: 'May 2024 – Jun 2025', role: 'Sales Associate', org: 'Nordstrom · Palo Alto, CA', points: [
+          'Generated over $600,000 in sales by exceeding performance targets through customer engagement.'] }
+      ]
+    };
+  }
+}
+
+const comp = new Component({});
+const tpl = document.getElementById('demo-tpl').textContent;
+function draw() {
+  const handlers = [];
+  const html = render(tpl, comp.renderVals(), handlers);
+  const box = document.createElement('div'); box.innerHTML = html;
+  const fresh = box.firstElementChild;
+  document.getElementById('demo').replaceWith(fresh);
+  fresh.querySelectorAll('[data-on]').forEach((el) => {
+    const [ev, n] = el.getAttribute('data-on').split(':');
+    el.addEventListener(ev, handlers[+n]);
+  });
+}
+draw();
+</script>
+</body>
 </html>
