@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Games by Francisco Marquez · Trading Interview Practice</title>
+<meta name="description" content="Market Games, built by Francisco Marquez: 18 free browser games for quant trading interviews, including market making, Kelly bet sizing and a Zetamac-style mental math sprint.">
+<meta name="author" content="Francisco Marquez">
+<link rel="canonical" href="https://frankiemarquez.com/market-games/">
+<meta property="og:site_name" content="Francisco Marquez">
+<meta property="og:title" content="Market Games by Francisco Marquez · Trading Interview Practice">
+<meta property="og:description" content="Market Games, built by Francisco Marquez: 18 free browser games for quant trading interviews, including market making, Kelly bet sizing and a Zetamac-style mental math sprint.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://frankiemarquez.com/market-games/">
+<meta property="og:image" content="https://frankiemarquez.com/images/market-games-by-francisco-marquez.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<style>body{margin:0;background:#fff;color:#111;font:16px/1.7 Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+a{color:#111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#2f4fd8}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(6vw,20px)}
+header{border-bottom:1px solid #ececec}
+header .in{max-width:1120px;margin:0 auto;padding:18px max(6vw,20px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Instrument Serif',Georgia,serif;font-size:24px;text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:14px}nav a{color:#6b6b70;text-decoration:none;padding:10px 0}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;margin:56px 0 18px;text-wrap:balance}
+h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1;margin:48px 0 12px}
+.by{color:#6b6b70;font-size:15px;margin:0}
+.lede{font-size:19px;color:#3a3a3e;margin:22px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid #111;margin-top:40px}
+.stats div{padding:20px 20px 0 0}.stats b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:48px;line-height:1}.stats span{color:#6b6b70;font-size:15px}
+figure{margin:40px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid #ececec}figcaption{color:#6b6b70;font-size:14px;margin-top:10px}
+ul{padding-left:20px}li{margin:6px 0}
+.links{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:500;margin-top:20px}.links a{padding:10px 0}
+footer{margin-top:80px;background:#111;color:#a3a9b8;font-size:14px}footer .in{max-width:1120px;margin:0 auto;padding:28px max(6vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}footer a{color:#fff}</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="/"><img src="/images/logo-64.png" alt="" width="30" height="30">Francisco Marquez</a>
+<nav><a href="/#research">Research</a><a href="/#games">Market Games</a><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/Francisco_Marquez_Resume.pdf" style="color:#111" data-goatcounter-click="resume-download">Resume</a></nav></div></header>
+<main class="wrap">
+<h1>Market Games</h1>
+<p class="by">A free practice site for quantitative trading interviews · Built by Francisco Marquez (F.M)</p>
+<p class="lede">Market Games is a set of 18 browser games and drills that train the skills trading firms test in interviews: fast mental math, probability and expected value, making markets, sizing bets and estimation.</p>
+<div class="links"><a href="https://frankiemarquez.github.io/market-games/" data-goatcounter-click="market-games-play">Play Market Games ↗</a><a href="https://github.com/frankiemarquez/market-games" data-goatcounter-click="code-market-games">Source code ↗</a></div>
+<figure><img src="/images/market-games-by-francisco-marquez.jpg" alt="Market Games by Francisco Marquez: home page with a price chart, bid and ask quote, cards and dice" width="1440" height="730"></figure>
+<h2>What's inside</h2>
+<ul>
+<li><strong>Markets:</strong> a trading game, ETF arbitrage, a card game, dice market making, event contracts, a betting board and a market-making interviewer.</li>
+<li><strong>Math:</strong> a Zetamac-style arithmetic sprint, number sequences and mock online tests.</li>
+<li><strong>Probability:</strong> probability drills, Fermi estimation, expected-value games, Higher or Lower scored against the Kelly criterion, options basics, and poker and game theory.</li>
+<li><strong>Firm questions:</strong> 69 questions candidates report from 20 trading firms, each with a worked solution and a link to its source.</li>
+<li><strong>Practice modes:</strong> an interview mode, a full mock superday, a daily challenge, mental math lessons and a spaced-repetition review queue.</li>
+</ul>
+<h2>How it's built</h2>
+<p>A single-page JavaScript app hosted on GitHub Pages, with Google sign-in through Firebase Authentication and progress saved in Cloud Firestore.</p>
+<div class="links"><a href="/#games">Try the 30-second math sprint on the homepage</a><a href="/">Back to frankiemarquez.com</a></div>
+</main>
+<footer><div class="in"><span>© 2026 Francisco Marquez</span><span><a href="/">frankiemarquez.com</a> · <a href="https://www.linkedin.com/in/frankiemarquez/" data-goatcounter-click="linkedin">LinkedIn</a></span></div></footer>
+<script data-goatcounter="https://frankiemarquez.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

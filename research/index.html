@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisco Marquez · Stanford SURF Research: Reaching for Unfamiliar Objects</title>
+<meta name="description" content="Francisco Marquez’s Stanford SURF 2026 research in the Interactive Perception and Robot Learning Lab: a simulated robot that finds and reaches for unseen objects from text, using SAM 3, point clouds and differential IK.">
+<meta name="author" content="Francisco Marquez">
+<link rel="canonical" href="https://frankiemarquez.com/research/">
+<meta property="og:site_name" content="Francisco Marquez">
+<meta property="og:title" content="Francisco Marquez · Stanford SURF Research: Reaching for Unfamiliar Objects">
+<meta property="og:description" content="Francisco Marquez’s Stanford SURF 2026 research in the Interactive Perception and Robot Learning Lab: a simulated robot that finds and reaches for unseen objects from text, using SAM 3, point clouds and differential IK.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://frankiemarquez.com/research/">
+<meta property="og:image" content="https://frankiemarquez.com/images/francisco-marquez-stanford-surf-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<style>body{margin:0;background:#fff;color:#111;font:16px/1.7 Inter,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+a{color:#111;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#2f4fd8}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(6vw,20px)}
+header{border-bottom:1px solid #ececec}
+header .in{max-width:1120px;margin:0 auto;padding:18px max(6vw,20px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Instrument Serif',Georgia,serif;font-size:24px;text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:14px}nav a{color:#6b6b70;text-decoration:none;padding:10px 0}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;margin:56px 0 18px;text-wrap:balance}
+h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1;margin:48px 0 12px}
+.by{color:#6b6b70;font-size:15px;margin:0}
+.lede{font-size:19px;color:#3a3a3e;margin:22px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid #111;margin-top:40px}
+.stats div{padding:20px 20px 0 0}.stats b{display:block;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:48px;line-height:1}.stats span{color:#6b6b70;font-size:15px}
+figure{margin:40px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid #ececec}figcaption{color:#6b6b70;font-size:14px;margin-top:10px}
+ul{padding-left:20px}li{margin:6px 0}
+.links{display:flex;flex-wrap:wrap;gap:4px 28px;font-weight:500;margin-top:20px}.links a{padding:10px 0}
+footer{margin-top:80px;background:#111;color:#a3a9b8;font-size:14px}footer .in{max-width:1120px;margin:0 auto;padding:28px max(6vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}footer a{color:#fff}</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="/"><img src="/images/logo-64.png" alt="" width="30" height="30">Francisco Marquez</a>
+<nav><a href="/#research">Research</a><a href="/#games">Market Games</a><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/Francisco_Marquez_Resume.pdf" style="color:#111" data-goatcounter-click="resume-download">Resume</a></nav></div></header>
+<main class="wrap">
+<h1>Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation</h1>
+<p class="by">Francisco Marquez · Stanford Summer Undergraduate Research Fellowship (SURF), 2026<br>Interactive Perception and Robot Learning Lab (IPRL), Department of Computer Science, Stanford University · Advised by Prof. Jeannette Bohg · With Cherie Ho and Alberta Longhini</p>
+<p class="lede">How can a robot find and reach for an object it has never seen before, from a plain-language description and with no retraining? This summer research project built a full sense, plan and act pipeline that does exactly that for a simulated robot arm.</p>
+<div class="stats">
+<div><b>6 / 6</b><span>test objects identified from a description alone, by color and shape</span></div>
+<div><b>≈2 cm</b><span>hand-to-target distance while tracing a circle</span></div>
+<div><b>5×</b><span>faster rendering after finding that shadows, not image size, were the slowdown</span></div>
+</div>
+<h2>The setup</h2>
+<p>The robot is a simulated 7-degree-of-freedom Franka Emika Panda arm in MuJoCo. It is given a text query, such as "the blue cylinder", and has to find that object in the scene and move its hand to it, using zero labeled training examples.</p>
+<h2>How it works</h2>
+<ul>
+<li><strong>Sense:</strong> SAM 3 segments candidate objects from the text prompt. RGB-D camera images are fused into 3D point clouds, and plane removal and clustering isolate each object so it can be located and measured.</li>
+<li><strong>Plan and act:</strong> damped-least-squares differential inverse kinematics with null-space control moves the arm smoothly toward the target.</li>
+<li><strong>The math:</strong> linear algebra, computational geometry and 3D coordinate transformations tie camera pixels, point clouds and the robot's joints together.</li>
+</ul>
+<h2>Results</h2>
+<p>The pipeline identified all six test objects from color and shape alone and tracked targets to within about 2 cm. Profiling also showed that rendering time was dominated by shadows rather than image resolution; fixing that made rendering five times faster.</p>
+<figure><img src="/images/francisco-marquez-stanford-surf-poster.jpg" alt="Francisco Marquez's Stanford SURF research poster: Seeing, Finding, and Reaching for Unfamiliar Objects in Simulation" width="2970" height="1980"><figcaption>Research poster presented at the end of Stanford's Summer Undergraduate Research Fellowship.</figcaption></figure>
+<div class="links"><a href="https://github.com/frankiemarquez/mujoco-pointcloud" data-goatcounter-click="code-mujoco-pointcloud">View the code ↗</a><a href="/">Back to frankiemarquez.com</a></div>
+</main>
+<footer><div class="in"><span>© 2026 Francisco Marquez</span><span><a href="/">frankiemarquez.com</a> · <a href="https://www.linkedin.com/in/frankiemarquez/" data-goatcounter-click="linkedin">LinkedIn</a></span></div></footer>
+<script data-goatcounter="https://frankiemarquez.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
